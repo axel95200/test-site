@@ -1,0 +1,80 @@
+/* ----- Style général ----- */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f9f9f9;
+  color: #333;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+/* ----- En-tête ----- */
+header {
+  background-color: #007bff;
+  color: white;
+  padding: 40px 20px;
+}
+
+/* ----- Menu de navigation ----- */
+nav {
+  background-color: #eee;
+  padding: 10px;
+}
+
+nav a {
+  color: #007bff;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* ----- Sections ----- */
+section {
+  margin: 40px auto;
+  max-width: 600px;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  text-align: left;
+}
+
+section h2 {
+  text-align: center;
+}
+
+/* ----- Bouton ----- */
+button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+/* ----- Pied de page ----- */
+footer {
+  background-color: #222;
+  color: white;
+  padding: 10px;
+  font-size: 14px;
+  margin-top: 40px;
+}
+/* Défilement fluide quand on clique sur les liens du menu */
+html {
+  scroll-behavior: smooth;
+}
+/* Lien actif du menu */
+nav a.active {
+  color: #ff6600; /* couleur du lien actif */
+  font-weight: bold;
+}
